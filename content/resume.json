@@ -1,6 +1,23 @@
 {
   "publications": [
     {
+      "title": "ChartAlign: Decoder-Free Visual Adaptation for Pictorial Chart Understanding in Large MLLMs",
+      "date": "2026.12",
+      "authors": "Jing Xu, Lutao Yan, Zhihao Shuai, Yiyun Chen, Weikai Yang",
+      "venue": "arXiv.",
+      "category": "preprint",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.03124"
+        }
+      ],
+      "image": "chartalign.png",
+      "corresponding": [
+        "Weikai Yang"
+      ]
+    },
+    {
       "title": "RISE: Reliable Inference and State Evolution for CLIP Test-Time Adaptation under Mixed Corruption Streams",
       "date": "2026.11",
       "authors": "Yiyun Chen*, Zhihao Shuai*, Jing Xu, Weikai Yang",
